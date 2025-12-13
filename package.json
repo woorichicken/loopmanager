@@ -1,0 +1,32 @@
+{
+  "name": "loopmanager",
+  "version": "1.0.0",
+  "description": "Linear 이슈 관리 자동화 CLI 에이전트",
+  "main": "dist/server.js",
+  "scripts": {
+    "build": "tsc && cd ui && npm run build",
+    "start": "node dist/server.js",
+    "dev": "tsc && node dist/server.js",
+    "cli": "node dist/index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@linear/sdk": "^65.2.0",
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/node": "^24.10.2",
+    "@types/ws": "^8.18.1",
+    "body-parser": "^2.2.1",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "typescript": "^5.9.3",
+    "ws": "^8.18.3"
+  },
+  "devDependencies": {
+      "@types/node": "^24.10.2"
+  }
+}
